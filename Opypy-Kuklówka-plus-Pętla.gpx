@@ -1,0 +1,5181 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes' ?>
+<gpx version="1.1" creator="https://gpx.studio" xmlns="http://www.topografix.com/GPX/1/1" xmlns:osmand="https://osmand.net/docs/technical/osmand-file-formats/osmand-gpx" xmlns:gpxtpx="https://www8.garmin.com/xmlschemas/TrackPointExtensionv1.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 https://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <name>New file 2</name>
+    <author>
+      <name>gpx.studio</name>
+      <link href="https://gpx.studio" />
+    </author>
+    <time>2025-10-24T19:29:47Z</time>
+  </metadata>
+  <trk>
+    <name>New file 2</name>
+    <trkseg>
+      <trkpt lat="52.091228" lon="20.676323">
+        <ele>118.2</ele>
+        <extensions>
+          <osmand:highway>residential</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.090608" lon="20.675753">
+        <ele>118.2</ele>
+        <extensions>
+          <osmand:highway>residential</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.09121" lon="20.674047">
+        <ele>119.2</ele>
+        <extensions>
+          <osmand:smoothness>intermediate</osmand:smoothness>
+          <osmand:surface>concrete</osmand:surface>
+          <osmand:highway>residential</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.090871" lon="20.673752">
+        <ele>119</ele>
+        <extensions>
+          <osmand:smoothness>intermediate</osmand:smoothness>
+          <osmand:surface>concrete</osmand:surface>
+          <osmand:highway>residential</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.090827" lon="20.673611">
+        <ele>119</ele>
+        <extensions>
+          <osmand:smoothness>intermediate</osmand:smoothness>
+          <osmand:surface>concrete</osmand:surface>
+          <osmand:highway>residential</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.090841" lon="20.673462">
+        <ele>119</ele>
+        <extensions>
+          <osmand:smoothness>intermediate</osmand:smoothness>
+          <osmand:surface>concrete</osmand:surface>
+          <osmand:highway>residential</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.090999" lon="20.672982">
+        <ele>118.5</ele>
+        <extensions>
+          <osmand:smoothness>intermediate</osmand:smoothness>
+          <osmand:surface>concrete</osmand:surface>
+          <osmand:highway>residential</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.091005" lon="20.672855">
+        <ele>118.2</ele>
+        <extensions>
+          <osmand:smoothness>intermediate</osmand:smoothness>
+          <osmand:surface>concrete</osmand:surface>
+          <osmand:highway>residential</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.090955" lon="20.67275">
+        <ele>118.2</ele>
+        <extensions>
+          <osmand:smoothness>intermediate</osmand:smoothness>
+          <osmand:surface>concrete</osmand:surface>
+          <osmand:highway>residential</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.09061" lon="20.672397">
+        <ele>118</ele>
+        <extensions>
+          <osmand:smoothness>intermediate</osmand:smoothness>
+          <osmand:surface>concrete</osmand:surface>
+          <osmand:highway>residential</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.090169" lon="20.671864">
+        <ele>118</ele>
+        <extensions>
+          <osmand:smoothness>intermediate</osmand:smoothness>
+          <osmand:surface>concrete</osmand:surface>
+          <osmand:highway>residential</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.090121" lon="20.6718">
+        <ele>118</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>3</osmand:estimated_traffic_class>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.090079" lon="20.671898">
+        <ele>118</ele>
+        <extensions>
+          <osmand:surface>ground</osmand:surface>
+          <osmand:highway>residential</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.08962" lon="20.671507">
+        <ele>118</ele>
+        <extensions>
+          <osmand:surface>ground</osmand:surface>
+          <osmand:highway>residential</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.089095" lon="20.67103">
+        <ele>117.5</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.088277" lon="20.670272">
+        <ele>119</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.088118" lon="20.670152">
+        <ele>119.8</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.087443" lon="20.669831">
+        <ele>121.5</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.086767" lon="20.669417">
+        <ele>121.8</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.08633" lon="20.66913">
+        <ele>120</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.084557" lon="20.66768">
+        <ele>118.5</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.084553" lon="20.667676">
+        <ele>118.5</ele>
+        <extensions>
+          <osmand:surface>unpaved</osmand:surface>
+          <osmand:highway>residential</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.083565" lon="20.666875">
+        <ele>118.2</ele>
+        <extensions>
+          <osmand:surface>unpaved</osmand:surface>
+          <osmand:highway>residential</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.081645" lon="20.665314">
+        <ele>122.8</ele>
+        <extensions>
+          <osmand:surface>unpaved</osmand:surface>
+          <osmand:highway>residential</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.080336" lon="20.664435">
+        <ele>120.8</ele>
+        <extensions>
+          <osmand:smoothness>very_bad</osmand:smoothness>
+          <osmand:surface>unpaved</osmand:surface>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.080349" lon="20.664382">
+        <ele>120.5</ele>
+        <extensions>
+          <osmand:smoothness>very_bad</osmand:smoothness>
+          <osmand:surface>unpaved</osmand:surface>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.080427" lon="20.664077">
+        <ele>120.2</ele>
+        <extensions>
+          <osmand:smoothness>very_bad</osmand:smoothness>
+          <osmand:surface>unpaved</osmand:surface>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.080763" lon="20.663107">
+        <ele>119.8</ele>
+        <extensions>
+          <osmand:surface>unpaved</osmand:surface>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.080274" lon="20.661572">
+        <ele>119.8</ele>
+        <extensions>
+          <osmand:surface>unpaved</osmand:surface>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.080384" lon="20.661107">
+        <ele>119.5</ele>
+        <extensions>
+          <osmand:surface>unpaved</osmand:surface>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.08046" lon="20.660693">
+        <ele>119.2</ele>
+        <extensions>
+          <osmand:surface>unpaved</osmand:surface>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.079691" lon="20.659829">
+        <ele>120</ele>
+        <extensions>
+          <osmand:surface>paved</osmand:surface>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>service</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.079285" lon="20.659373">
+        <ele>121</ele>
+        <extensions>
+          <osmand:surface>paved</osmand:surface>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>service</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.079249" lon="20.659333">
+        <ele>121.2</ele>
+        <extensions>
+          <osmand:highway>residential</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.079384" lon="20.658839">
+        <ele>121.2</ele>
+        <extensions>
+          <osmand:highway>residential</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.079683" lon="20.658251">
+        <ele>119.5</ele>
+        <extensions>
+          <osmand:highway>residential</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.080449" lon="20.656864">
+        <ele>116.8</ele>
+        <extensions>
+          <osmand:highway>residential</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.080658" lon="20.656625">
+        <ele>116.8</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>residential</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.080677" lon="20.65648">
+        <ele>116.8</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>residential</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.080465" lon="20.654812">
+        <ele>115.2</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>residential</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.080352" lon="20.653925">
+        <ele>115.5</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>residential</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.080258" lon="20.65343">
+        <ele>115.5</ele>
+        <extensions>
+          <osmand:smoothness>excellent</osmand:smoothness>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>3</osmand:estimated_traffic_class>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.080242" lon="20.653438">
+        <ele>115.5</ele>
+        <extensions>
+          <osmand:smoothness>excellent</osmand:smoothness>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>3</osmand:estimated_traffic_class>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.080258" lon="20.65343">
+        <ele>115.5</ele>
+        <extensions>
+          <osmand:highway>residential</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.078799" lon="20.651041">
+        <ele>117.8</ele>
+        <extensions>
+          <osmand:surface>gravel</osmand:surface>
+          <osmand:highway>service</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.078448" lon="20.650489">
+        <ele>117.8</ele>
+        <extensions>
+          <osmand:surface>gravel</osmand:surface>
+          <osmand:highway>service</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.076427" lon="20.647387">
+        <ele>120.8</ele>
+        <extensions>
+          <osmand:surface>gravel</osmand:surface>
+          <osmand:highway>service</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.075279" lon="20.645624">
+        <ele>121.5</ele>
+        <extensions>
+          <osmand:surface>paved</osmand:surface>
+          <osmand:highway>residential</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.07587" lon="20.645042">
+        <ele>121</ele>
+        <extensions>
+          <osmand:surface>paved</osmand:surface>
+          <osmand:highway>residential</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.076664" lon="20.644223">
+        <ele>123</ele>
+        <extensions>
+          <osmand:surface>unpaved</osmand:surface>
+          <osmand:highway>residential</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.075618" lon="20.64253">
+        <ele>119.5</ele>
+        <extensions>
+          <osmand:surface>unpaved</osmand:surface>
+          <osmand:highway>residential</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.074662" lon="20.641017">
+        <ele>120.5</ele>
+        <extensions>
+          <osmand:highway>residential</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.074955" lon="20.640657">
+        <ele>120</ele>
+        <extensions>
+          <osmand:highway>residential</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.075947" lon="20.639437">
+        <ele>119.8</ele>
+        <extensions>
+          <osmand:highway>residential</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.07663" lon="20.638665">
+        <ele>118</ele>
+        <extensions>
+          <osmand:highway>unclassified</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.076069" lon="20.637795">
+        <ele>118.8</ele>
+        <extensions>
+          <osmand:highway>unclassified</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.074306" lon="20.635046">
+        <ele>120.2</ele>
+        <extensions>
+          <osmand:highway>unclassified</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.074215" lon="20.634871">
+        <ele>120.5</ele>
+        <extensions>
+          <osmand:highway>unclassified</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.074154" lon="20.634711">
+        <ele>120.5</ele>
+        <extensions>
+          <osmand:highway>unclassified</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.074103" lon="20.634339">
+        <ele>120.2</ele>
+        <extensions>
+          <osmand:highway>unclassified</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.074054" lon="20.634133">
+        <ele>120</ele>
+        <extensions>
+          <osmand:highway>unclassified</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.073539" lon="20.632871">
+        <ele>120.2</ele>
+        <extensions>
+          <osmand:highway>unclassified</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.07319" lon="20.632119">
+        <ele>121.5</ele>
+        <extensions>
+          <osmand:highway>unclassified</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.073174" lon="20.632064">
+        <ele>121.5</ele>
+        <extensions>
+          <osmand:smoothness>excellent</osmand:smoothness>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>3</osmand:estimated_traffic_class>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.073256" lon="20.632026">
+        <ele>121.2</ele>
+        <extensions>
+          <osmand:smoothness>excellent</osmand:smoothness>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>3</osmand:estimated_traffic_class>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.073174" lon="20.632064">
+        <ele>121.5</ele>
+        <extensions>
+          <osmand:smoothness>excellent</osmand:smoothness>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>3</osmand:estimated_traffic_class>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.072061" lon="20.632462">
+        <ele>120.8</ele>
+        <extensions>
+          <osmand:smoothness>excellent</osmand:smoothness>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>3</osmand:estimated_traffic_class>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.07123" lon="20.632763">
+        <ele>119.2</ele>
+        <extensions>
+          <osmand:smoothness>excellent</osmand:smoothness>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>3</osmand:estimated_traffic_class>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.071027" lon="20.632877">
+        <ele>119</ele>
+        <extensions>
+          <osmand:smoothness>excellent</osmand:smoothness>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>3</osmand:estimated_traffic_class>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.070846" lon="20.633011">
+        <ele>119</ele>
+        <extensions>
+          <osmand:smoothness>excellent</osmand:smoothness>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>3</osmand:estimated_traffic_class>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.070677" lon="20.633172">
+        <ele>119.2</ele>
+        <extensions>
+          <osmand:smoothness>excellent</osmand:smoothness>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>3</osmand:estimated_traffic_class>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.070498" lon="20.633393">
+        <ele>119.8</ele>
+        <extensions>
+          <osmand:smoothness>excellent</osmand:smoothness>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>3</osmand:estimated_traffic_class>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.069561" lon="20.634661">
+        <ele>121.2</ele>
+        <extensions>
+          <osmand:smoothness>excellent</osmand:smoothness>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>3</osmand:estimated_traffic_class>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.069381" lon="20.634907">
+        <ele>121.5</ele>
+        <extensions>
+          <osmand:smoothness>excellent</osmand:smoothness>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>3</osmand:estimated_traffic_class>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.068444" lon="20.636183">
+        <ele>121.5</ele>
+        <extensions>
+          <osmand:smoothness>excellent</osmand:smoothness>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>3</osmand:estimated_traffic_class>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.068236" lon="20.636444">
+        <ele>121</ele>
+        <extensions>
+          <osmand:smoothness>excellent</osmand:smoothness>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>3</osmand:estimated_traffic_class>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.067446" lon="20.637383">
+        <ele>121</ele>
+        <extensions>
+          <osmand:smoothness>excellent</osmand:smoothness>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>2</osmand:estimated_traffic_class>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.067164" lon="20.637721">
+        <ele>120.8</ele>
+        <extensions>
+          <osmand:smoothness>excellent</osmand:smoothness>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>2</osmand:estimated_traffic_class>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.06697" lon="20.637946">
+        <ele>120.5</ele>
+        <extensions>
+          <osmand:smoothness>excellent</osmand:smoothness>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>2</osmand:estimated_traffic_class>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.066428" lon="20.638588">
+        <ele>120.5</ele>
+        <extensions>
+          <osmand:smoothness>excellent</osmand:smoothness>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>2</osmand:estimated_traffic_class>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.066317" lon="20.638707">
+        <ele>120.8</ele>
+        <extensions>
+          <osmand:smoothness>excellent</osmand:smoothness>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>2</osmand:estimated_traffic_class>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.066199" lon="20.638804">
+        <ele>121</ele>
+        <extensions>
+          <osmand:smoothness>excellent</osmand:smoothness>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>2</osmand:estimated_traffic_class>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.066073" lon="20.638867">
+        <ele>121.2</ele>
+        <extensions>
+          <osmand:smoothness>excellent</osmand:smoothness>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>2</osmand:estimated_traffic_class>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.065845" lon="20.638906">
+        <ele>121.5</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>2</osmand:estimated_traffic_class>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.065443" lon="20.638942">
+        <ele>121.8</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>2</osmand:estimated_traffic_class>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.065051" lon="20.638978">
+        <ele>121.8</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>2</osmand:estimated_traffic_class>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.064896" lon="20.638995">
+        <ele>122</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>2</osmand:estimated_traffic_class>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.064701" lon="20.639011">
+        <ele>122.2</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>2</osmand:estimated_traffic_class>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.063559" lon="20.639119">
+        <ele>123.5</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>2</osmand:estimated_traffic_class>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.062582" lon="20.63921">
+        <ele>124.8</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>2</osmand:estimated_traffic_class>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.061673" lon="20.639295">
+        <ele>125.8</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>2</osmand:estimated_traffic_class>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.061099" lon="20.63935">
+        <ele>127.2</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>2</osmand:estimated_traffic_class>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.06105" lon="20.639354">
+        <ele>127.2</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>2</osmand:estimated_traffic_class>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.060735" lon="20.639385">
+        <ele>128.2</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>2</osmand:estimated_traffic_class>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.060451" lon="20.639411">
+        <ele>129</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>2</osmand:estimated_traffic_class>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.060077" lon="20.639446">
+        <ele>130</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>2</osmand:estimated_traffic_class>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.059686" lon="20.639483">
+        <ele>130.8</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>2</osmand:estimated_traffic_class>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.059552" lon="20.639498">
+        <ele>131</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>2</osmand:estimated_traffic_class>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.059334" lon="20.639518">
+        <ele>131.2</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>2</osmand:estimated_traffic_class>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.059067" lon="20.639544">
+        <ele>131.8</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>2</osmand:estimated_traffic_class>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.058766" lon="20.639573">
+        <ele>132.5</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>2</osmand:estimated_traffic_class>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.058598" lon="20.639598">
+        <ele>133</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>2</osmand:estimated_traffic_class>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.058438" lon="20.639659">
+        <ele>133.5</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>2</osmand:estimated_traffic_class>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.058288" lon="20.639765">
+        <ele>133.8</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>2</osmand:estimated_traffic_class>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.058215" lon="20.639835">
+        <ele>133.8</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>2</osmand:estimated_traffic_class>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.058106" lon="20.639962">
+        <ele>133.8</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>2</osmand:estimated_traffic_class>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.058058" lon="20.640032">
+        <ele>133.8</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>2</osmand:estimated_traffic_class>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.0577" lon="20.64057">
+        <ele>133.8</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>2</osmand:estimated_traffic_class>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.057609" lon="20.640688">
+        <ele>133.8</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>2</osmand:estimated_traffic_class>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.057539" lon="20.640762">
+        <ele>133.8</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>2</osmand:estimated_traffic_class>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.057467" lon="20.640821">
+        <ele>134</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>2</osmand:estimated_traffic_class>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.057414" lon="20.640852">
+        <ele>134</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>2</osmand:estimated_traffic_class>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.057467" lon="20.640821">
+        <ele>134</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>2</osmand:estimated_traffic_class>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.057539" lon="20.640762">
+        <ele>133.8</ele>
+        <extensions>
+          <osmand:surface>gravel</osmand:surface>
+          <osmand:highway>residential</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.056251" lon="20.635409">
+        <ele>135</ele>
+        <extensions>
+          <osmand:surface>gravel</osmand:surface>
+          <osmand:highway>residential</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.055995" lon="20.634361">
+        <ele>136.8</ele>
+        <extensions>
+          <osmand:surface>gravel</osmand:surface>
+          <osmand:highway>residential</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.055594" lon="20.632717">
+        <ele>140.8</ele>
+        <extensions>
+          <osmand:surface>gravel</osmand:surface>
+          <osmand:highway>residential</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.055515" lon="20.63236">
+        <ele>141.8</ele>
+        <extensions>
+          <osmand:surface>gravel</osmand:surface>
+          <osmand:highway>residential</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.05539" lon="20.631793">
+        <ele>143.2</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.055316" lon="20.631451">
+        <ele>143.8</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.055246" lon="20.631127">
+        <ele>144.5</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.055121" lon="20.630548">
+        <ele>145.2</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.054748" lon="20.629012">
+        <ele>145.2</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.054447" lon="20.627744">
+        <ele>145.8</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.054257" lon="20.626908">
+        <ele>146.5</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.053594" lon="20.624241">
+        <ele>144.2</ele>
+        <extensions>
+          <osmand:tracktype>grade4</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.05375" lon="20.624106">
+        <ele>144</ele>
+        <extensions>
+          <osmand:tracktype>grade4</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.053594" lon="20.624241">
+        <ele>144.2</ele>
+        <extensions>
+          <osmand:tracktype>grade4</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.052121" lon="20.62525">
+        <ele>145</ele>
+        <extensions>
+          <osmand:tracktype>grade4</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.051555" lon="20.62416">
+        <ele>144.2</ele>
+        <extensions>
+          <osmand:tracktype>grade4</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.05153" lon="20.624111">
+        <ele>144.2</ele>
+        <extensions>
+          <osmand:tracktype>grade4</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.051087" lon="20.624431">
+        <ele>145.8</ele>
+        <extensions>
+          <osmand:tracktype>grade4</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.050255" lon="20.62503">
+        <ele>146</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.047696" lon="20.626768">
+        <ele>140.5</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.044792" lon="20.628786">
+        <ele>146.5</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.044012" lon="20.629327">
+        <ele>147</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.044012" lon="20.629327">
+        <ele>147</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.043987" lon="20.629345">
+        <ele>147.2</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.043871" lon="20.628356">
+        <ele>147</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.043771" lon="20.627181">
+        <ele>149.5</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.043713" lon="20.62651">
+        <ele>150.8</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.043337" lon="20.623269">
+        <ele>148.8</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.04327" lon="20.622397">
+        <ele>146.2</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.044243" lon="20.617337">
+        <ele>150.8</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.044411" lon="20.616527">
+        <ele>150.2</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.044045" lon="20.613877">
+        <ele>149.2</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.044072" lon="20.613682">
+        <ele>149.5</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.044161" lon="20.613057">
+        <ele>149</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.044413" lon="20.61239">
+        <ele>146</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.045506" lon="20.608622">
+        <ele>140.2</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.045605" lon="20.607856">
+        <ele>139</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.045683" lon="20.607257">
+        <ele>139</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.045683" lon="20.606485">
+        <ele>139</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.044791" lon="20.602721">
+        <ele>136</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.044719" lon="20.602136">
+        <ele>136</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.044754" lon="20.601137">
+        <ele>135.2</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.044927" lon="20.59984">
+        <ele>134.5</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.044982" lon="20.599546">
+        <ele>134.2</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.044991" lon="20.599381">
+        <ele>134</ele>
+        <extensions>
+          <osmand:smoothness>excellent</osmand:smoothness>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>1</osmand:estimated_traffic_class>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.045112" lon="20.599102">
+        <ele>133.8</ele>
+        <extensions>
+          <osmand:smoothness>excellent</osmand:smoothness>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>1</osmand:estimated_traffic_class>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.045615" lon="20.597712">
+        <ele>132.5</ele>
+        <extensions>
+          <osmand:smoothness>excellent</osmand:smoothness>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>1</osmand:estimated_traffic_class>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.045698" lon="20.597439">
+        <ele>132</ele>
+        <extensions>
+          <osmand:smoothness>excellent</osmand:smoothness>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>1</osmand:estimated_traffic_class>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.045789" lon="20.597055">
+        <ele>132</ele>
+        <extensions>
+          <osmand:smoothness>excellent</osmand:smoothness>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>1</osmand:estimated_traffic_class>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.045818" lon="20.596871">
+        <ele>132</ele>
+        <extensions>
+          <osmand:smoothness>excellent</osmand:smoothness>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>1</osmand:estimated_traffic_class>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.04587" lon="20.596451">
+        <ele>131.8</ele>
+        <extensions>
+          <osmand:smoothness>excellent</osmand:smoothness>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>1</osmand:estimated_traffic_class>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.04593" lon="20.595587">
+        <ele>131</ele>
+        <extensions>
+          <osmand:smoothness>excellent</osmand:smoothness>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>1</osmand:estimated_traffic_class>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.045995" lon="20.594109">
+        <ele>130</ele>
+        <extensions>
+          <osmand:smoothness>excellent</osmand:smoothness>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>1</osmand:estimated_traffic_class>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.046054" lon="20.593563">
+        <ele>130</ele>
+        <extensions>
+          <osmand:smoothness>excellent</osmand:smoothness>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>1</osmand:estimated_traffic_class>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.046116" lon="20.593201">
+        <ele>129.5</ele>
+        <extensions>
+          <osmand:smoothness>excellent</osmand:smoothness>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>1</osmand:estimated_traffic_class>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.046178" lon="20.593031">
+        <ele>129.2</ele>
+        <extensions>
+          <osmand:highway>secondary</osmand:highway>
+          <osmand:estimated_traffic_class>2</osmand:estimated_traffic_class>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.045672" lon="20.592288">
+        <ele>127.2</ele>
+        <extensions>
+          <osmand:highway>secondary</osmand:highway>
+          <osmand:estimated_traffic_class>2</osmand:estimated_traffic_class>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.045554" lon="20.592114">
+        <ele>126.8</ele>
+        <extensions>
+          <osmand:highway>secondary</osmand:highway>
+          <osmand:estimated_traffic_class>2</osmand:estimated_traffic_class>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.045333" lon="20.591781">
+        <ele>125.8</ele>
+        <extensions>
+          <osmand:highway>secondary</osmand:highway>
+          <osmand:estimated_traffic_class>2</osmand:estimated_traffic_class>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.04512" lon="20.591533">
+        <ele>125.2</ele>
+        <extensions>
+          <osmand:highway>secondary</osmand:highway>
+          <osmand:estimated_traffic_class>2</osmand:estimated_traffic_class>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.04494" lon="20.591358">
+        <ele>125.5</ele>
+        <extensions>
+          <osmand:highway>secondary</osmand:highway>
+          <osmand:estimated_traffic_class>2</osmand:estimated_traffic_class>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.044684" lon="20.591173">
+        <ele>126.2</ele>
+        <extensions>
+          <osmand:highway>secondary</osmand:highway>
+          <osmand:estimated_traffic_class>2</osmand:estimated_traffic_class>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.044422" lon="20.591042">
+        <ele>127</ele>
+        <extensions>
+          <osmand:highway>secondary</osmand:highway>
+          <osmand:estimated_traffic_class>2</osmand:estimated_traffic_class>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.044214" lon="20.590974">
+        <ele>127.5</ele>
+        <extensions>
+          <osmand:highway>secondary</osmand:highway>
+          <osmand:estimated_traffic_class>2</osmand:estimated_traffic_class>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.044015" lon="20.590927">
+        <ele>128.2</ele>
+        <extensions>
+          <osmand:highway>secondary</osmand:highway>
+          <osmand:estimated_traffic_class>2</osmand:estimated_traffic_class>
+          <osmand:oneway>yes</osmand:oneway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.043841" lon="20.59089">
+        <ele>129</ele>
+        <extensions>
+          <osmand:highway>secondary</osmand:highway>
+          <osmand:estimated_traffic_class>2</osmand:estimated_traffic_class>
+          <osmand:oneway>yes</osmand:oneway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.04378" lon="20.590882">
+        <ele>129.2</ele>
+        <extensions>
+          <osmand:highway>secondary</osmand:highway>
+          <osmand:estimated_traffic_class>2</osmand:estimated_traffic_class>
+          <osmand:oneway>yes</osmand:oneway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.043725" lon="20.590854">
+        <ele>129.5</ele>
+        <extensions>
+          <osmand:junction>roundabout</osmand:junction>
+          <osmand:highway>secondary</osmand:highway>
+          <osmand:estimated_traffic_class>2</osmand:estimated_traffic_class>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.043702" lon="20.590819">
+        <ele>129.5</ele>
+        <extensions>
+          <osmand:junction>roundabout</osmand:junction>
+          <osmand:highway>secondary</osmand:highway>
+          <osmand:estimated_traffic_class>2</osmand:estimated_traffic_class>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.043673" lon="20.590797">
+        <ele>129.8</ele>
+        <extensions>
+          <osmand:junction>roundabout</osmand:junction>
+          <osmand:highway>secondary</osmand:highway>
+          <osmand:estimated_traffic_class>2</osmand:estimated_traffic_class>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.043642" lon="20.590788">
+        <ele>129.8</ele>
+        <extensions>
+          <osmand:junction>roundabout</osmand:junction>
+          <osmand:highway>secondary</osmand:highway>
+          <osmand:estimated_traffic_class>2</osmand:estimated_traffic_class>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.043611" lon="20.590794">
+        <ele>130</ele>
+        <extensions>
+          <osmand:junction>roundabout</osmand:junction>
+          <osmand:highway>secondary</osmand:highway>
+          <osmand:estimated_traffic_class>2</osmand:estimated_traffic_class>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.043582" lon="20.590815">
+        <ele>130</ele>
+        <extensions>
+          <osmand:highway>secondary</osmand:highway>
+          <osmand:estimated_traffic_class>2</osmand:estimated_traffic_class>
+          <osmand:oneway>yes</osmand:oneway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.043537" lon="20.590808">
+        <ele>130.2</ele>
+        <extensions>
+          <osmand:highway>secondary</osmand:highway>
+          <osmand:estimated_traffic_class>2</osmand:estimated_traffic_class>
+          <osmand:oneway>yes</osmand:oneway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.043497" lon="20.590784">
+        <ele>130.2</ele>
+        <extensions>
+          <osmand:highway>secondary</osmand:highway>
+          <osmand:estimated_traffic_class>2</osmand:estimated_traffic_class>
+          <osmand:oneway>yes</osmand:oneway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.043167" lon="20.590475">
+        <ele>131</ele>
+        <extensions>
+          <osmand:highway>footway</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.043138" lon="20.590574">
+        <ele>131</ele>
+        <extensions>
+          <osmand:highway>footway</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.043123" lon="20.59062">
+        <ele>131</ele>
+        <extensions>
+          <osmand:highway>footway</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.043097" lon="20.590668">
+        <ele>130.8</ele>
+        <extensions>
+          <osmand:highway>footway</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.043079" lon="20.590668">
+        <ele>130.8</ele>
+        <extensions>
+          <osmand:bicycle>designated</osmand:bicycle>
+          <osmand:highway>path</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+          <osmand:foot>designated</osmand:foot>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.043027" lon="20.590624">
+        <ele>130.8</ele>
+        <extensions>
+          <osmand:bicycle>designated</osmand:bicycle>
+          <osmand:highway>path</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+          <osmand:foot>designated</osmand:foot>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.042709" lon="20.590415">
+        <ele>130.8</ele>
+        <extensions>
+          <osmand:bicycle>designated</osmand:bicycle>
+          <osmand:highway>path</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+          <osmand:foot>designated</osmand:foot>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.042638" lon="20.590345">
+        <ele>130.8</ele>
+        <extensions>
+          <osmand:bicycle>designated</osmand:bicycle>
+          <osmand:highway>path</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+          <osmand:foot>designated</osmand:foot>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.041708" lon="20.58976">
+        <ele>130.8</ele>
+        <extensions>
+          <osmand:bicycle>designated</osmand:bicycle>
+          <osmand:highway>path</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+          <osmand:foot>designated</osmand:foot>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.04162" lon="20.58975">
+        <ele>131</ele>
+        <extensions>
+          <osmand:bicycle>designated</osmand:bicycle>
+          <osmand:highway>path</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+          <osmand:foot>designated</osmand:foot>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.040763" lon="20.589239">
+        <ele>132</ele>
+        <extensions>
+          <osmand:bicycle>designated</osmand:bicycle>
+          <osmand:highway>path</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+          <osmand:foot>designated</osmand:foot>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.040651" lon="20.589116">
+        <ele>132.5</ele>
+        <extensions>
+          <osmand:bicycle>designated</osmand:bicycle>
+          <osmand:highway>path</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+          <osmand:foot>designated</osmand:foot>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.040343" lon="20.588928">
+        <ele>134</ele>
+        <extensions>
+          <osmand:bicycle>designated</osmand:bicycle>
+          <osmand:highway>path</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+          <osmand:foot>designated</osmand:foot>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.03943" lon="20.588381">
+        <ele>135.5</ele>
+        <extensions>
+          <osmand:bicycle>designated</osmand:bicycle>
+          <osmand:highway>path</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+          <osmand:foot>designated</osmand:foot>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.03929" lon="20.58835">
+        <ele>135.2</ele>
+        <extensions>
+          <osmand:bicycle>designated</osmand:bicycle>
+          <osmand:highway>path</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+          <osmand:foot>designated</osmand:foot>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.038899" lon="20.588113">
+        <ele>135.2</ele>
+        <extensions>
+          <osmand:bicycle>designated</osmand:bicycle>
+          <osmand:highway>path</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+          <osmand:foot>designated</osmand:foot>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.038645" lon="20.587939">
+        <ele>135.2</ele>
+        <extensions>
+          <osmand:bicycle>designated</osmand:bicycle>
+          <osmand:highway>path</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+          <osmand:foot>designated</osmand:foot>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.038363" lon="20.587763">
+        <ele>135.5</ele>
+        <extensions>
+          <osmand:bicycle>designated</osmand:bicycle>
+          <osmand:highway>path</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+          <osmand:foot>designated</osmand:foot>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.038247" lon="20.587637">
+        <ele>135.5</ele>
+        <extensions>
+          <osmand:bicycle>designated</osmand:bicycle>
+          <osmand:highway>path</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+          <osmand:foot>designated</osmand:foot>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.037268" lon="20.587019">
+        <ele>133.8</ele>
+        <extensions>
+          <osmand:bicycle>designated</osmand:bicycle>
+          <osmand:highway>path</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+          <osmand:foot>designated</osmand:foot>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.037119" lon="20.58691">
+        <ele>133.5</ele>
+        <extensions>
+          <osmand:bicycle>designated</osmand:bicycle>
+          <osmand:highway>path</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+          <osmand:foot>designated</osmand:foot>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.036942" lon="20.586813">
+        <ele>133.2</ele>
+        <extensions>
+          <osmand:bicycle>designated</osmand:bicycle>
+          <osmand:highway>path</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+          <osmand:foot>designated</osmand:foot>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.036777" lon="20.586575">
+        <ele>133</ele>
+        <extensions>
+          <osmand:bicycle>designated</osmand:bicycle>
+          <osmand:highway>path</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+          <osmand:foot>designated</osmand:foot>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.036591" lon="20.586338">
+        <ele>132.2</ele>
+        <extensions>
+          <osmand:highway>footway</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.036562" lon="20.586332">
+        <ele>132.2</ele>
+        <extensions>
+          <osmand:highway>footway</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.036531" lon="20.586283">
+        <ele>132.2</ele>
+        <extensions>
+          <osmand:highway>footway</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.036499" lon="20.58624">
+        <ele>132.2</ele>
+        <extensions>
+          <osmand:highway>footway</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.036495" lon="20.586205">
+        <ele>132.2</ele>
+        <extensions>
+          <osmand:highway>footway</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.036418" lon="20.586086">
+        <ele>132</ele>
+        <extensions>
+          <osmand:highway>footway</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.036401" lon="20.586049">
+        <ele>132</ele>
+        <extensions>
+          <osmand:highway>footway</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.0364" lon="20.586013">
+        <ele>132</ele>
+        <extensions>
+          <osmand:highway>footway</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.036407" lon="20.585975">
+        <ele>132</ele>
+        <extensions>
+          <osmand:highway>footway</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.03645" lon="20.585907">
+        <ele>132</ele>
+        <extensions>
+          <osmand:smoothness>excellent</osmand:smoothness>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>secondary</osmand:highway>
+          <osmand:estimated_traffic_class>2</osmand:estimated_traffic_class>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.036275" lon="20.585565">
+        <ele>132</ele>
+        <extensions>
+          <osmand:smoothness>excellent</osmand:smoothness>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>secondary</osmand:highway>
+          <osmand:estimated_traffic_class>2</osmand:estimated_traffic_class>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.036217" lon="20.585451">
+        <ele>132</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.036294" lon="20.585357">
+        <ele>132</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.036386" lon="20.585217">
+        <ele>132</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.036459" lon="20.584895">
+        <ele>132</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.03653" lon="20.584707">
+        <ele>132</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.036783" lon="20.583815">
+        <ele>132.5</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.03693" lon="20.583201">
+        <ele>132.8</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.037214" lon="20.582337">
+        <ele>131</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.037477" lon="20.580963">
+        <ele>129</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.037535" lon="20.580559">
+        <ele>129</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.037575" lon="20.580198">
+        <ele>129</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.037674" lon="20.579659">
+        <ele>129.2</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.037726" lon="20.579428">
+        <ele>129.2</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.037936" lon="20.578511">
+        <ele>129.2</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.03805" lon="20.577531">
+        <ele>131.5</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.038003" lon="20.576581">
+        <ele>133</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.038099" lon="20.576324">
+        <ele>133</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.038121" lon="20.576121">
+        <ele>132.8</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.038176" lon="20.574943">
+        <ele>131.5</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.038272" lon="20.573934">
+        <ele>129.8</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.038369" lon="20.57305">
+        <ele>129.2</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.038415" lon="20.572532">
+        <ele>129.8</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.038416" lon="20.57221">
+        <ele>130</ele>
+        <extensions>
+          <osmand:tracktype>grade4</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.038416" lon="20.572031">
+        <ele>130</ele>
+        <extensions>
+          <osmand:tracktype>grade4</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.038416" lon="20.572031">
+        <ele>130.4</ele>
+      </trkpt>
+      <trkpt lat="52.0384352" lon="20.5713007">
+        <ele>130.8</ele>
+      </trkpt>
+      <trkpt lat="52.0384545" lon="20.5705703">
+        <ele>130.4</ele>
+      </trkpt>
+      <trkpt lat="52.0384737" lon="20.56984">
+        <ele>131.5</ele>
+      </trkpt>
+      <trkpt lat="52.038493" lon="20.5691097">
+        <ele>131.5</ele>
+      </trkpt>
+      <trkpt lat="52.0384982" lon="20.5689115">
+        <ele>131.1</ele>
+      </trkpt>
+      <trkpt lat="52.0383473" lon="20.5682229">
+        <ele>131.4</ele>
+      </trkpt>
+      <trkpt lat="52.0381964" lon="20.5675343">
+        <ele>130.7</ele>
+      </trkpt>
+      <trkpt lat="52.0381075" lon="20.5671285">
+        <ele>130</ele>
+      </trkpt>
+      <trkpt lat="52.0379952" lon="20.5664206">
+        <ele>131.6</ele>
+      </trkpt>
+      <trkpt lat="52.0378829" lon="20.5657128">
+        <ele>135</ele>
+      </trkpt>
+      <trkpt lat="52.0378812" lon="20.565702">
+        <ele>135</ele>
+      </trkpt>
+      <trkpt lat="52.0377561" lon="20.5649999">
+        <ele>133.3</ele>
+      </trkpt>
+      <trkpt lat="52.0377441" lon="20.5649331">
+        <ele>133.1</ele>
+      </trkpt>
+      <trkpt lat="52.0380621" lon="20.5644162">
+        <ele>131.2</ele>
+      </trkpt>
+      <trkpt lat="52.0381829" lon="20.5642199">
+        <ele>131.2</ele>
+      </trkpt>
+      <trkpt lat="52.0381075" lon="20.5636181">
+        <ele>131.9</ele>
+      </trkpt>
+      <trkpt lat="52.0385221" lon="20.5633352">
+        <ele>133.4</ele>
+      </trkpt>
+      <trkpt lat="52.0386627" lon="20.5632392">
+        <ele>133.5</ele>
+      </trkpt>
+      <trkpt lat="52.0385718" lon="20.5625233">
+        <ele>131.9</ele>
+      </trkpt>
+      <trkpt lat="52.0384808" lon="20.5618074">
+        <ele>129.8</ele>
+      </trkpt>
+      <trkpt lat="52.0383898" lon="20.5610916">
+        <ele>131</ele>
+      </trkpt>
+      <trkpt lat="52.0382988" lon="20.5603757">
+        <ele>132.5</ele>
+      </trkpt>
+      <trkpt lat="52.0382079" lon="20.5596598">
+        <ele>132.5</ele>
+      </trkpt>
+      <trkpt lat="52.0381169" lon="20.5589439">
+        <ele>131.9</ele>
+      </trkpt>
+      <trkpt lat="52.0380259" lon="20.558228">
+        <ele>132</ele>
+      </trkpt>
+      <trkpt lat="52.0379349" lon="20.5575122">
+        <ele>131.6</ele>
+      </trkpt>
+      <trkpt lat="52.037844" lon="20.5567963">
+        <ele>131.7</ele>
+      </trkpt>
+      <trkpt lat="52.037843" lon="20.5567888">
+        <ele>131.7</ele>
+      </trkpt>
+      <trkpt lat="52.037851" lon="20.556758">
+        <ele>131</ele>
+        <extensions>
+          <osmand:surface>unpaved</osmand:surface>
+          <osmand:tracktype>grade2</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.037686" lon="20.556615">
+        <ele>131.2</ele>
+        <extensions>
+          <osmand:surface>unpaved</osmand:surface>
+          <osmand:tracktype>grade2</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.037101" lon="20.552032">
+        <ele>131.2</ele>
+        <extensions>
+          <osmand:surface>unpaved</osmand:surface>
+          <osmand:tracktype>grade2</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.037081" lon="20.551884">
+        <ele>131.2</ele>
+        <extensions>
+          <osmand:surface>unpaved</osmand:surface>
+          <osmand:tracktype>grade2</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.036873" lon="20.550326">
+        <ele>131.8</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>unclassified</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.035576" lon="20.550963">
+        <ele>132.5</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>unclassified</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.03129" lon="20.553122">
+        <ele>138.2</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>unclassified</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.031262" lon="20.553135">
+        <ele>138.2</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>unclassified</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.03129" lon="20.553122">
+        <ele>138.2</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.03044" lon="20.546372">
+        <ele>141</ele>
+        <extensions>
+          <osmand:access>permissive</osmand:access>
+          <osmand:smoothness>bad</osmand:smoothness>
+          <osmand:surface>ground</osmand:surface>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+          <osmand:vehicle>permissive</osmand:vehicle>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.0304" lon="20.546339">
+        <ele>141</ele>
+        <extensions>
+          <osmand:access>permissive</osmand:access>
+          <osmand:smoothness>bad</osmand:smoothness>
+          <osmand:surface>ground</osmand:surface>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+          <osmand:vehicle>permissive</osmand:vehicle>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.030331" lon="20.546338">
+        <ele>141</ele>
+        <extensions>
+          <osmand:access>permissive</osmand:access>
+          <osmand:smoothness>bad</osmand:smoothness>
+          <osmand:surface>ground</osmand:surface>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+          <osmand:vehicle>permissive</osmand:vehicle>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.030205" lon="20.546419">
+        <ele>140.5</ele>
+        <extensions>
+          <osmand:access>permissive</osmand:access>
+          <osmand:smoothness>bad</osmand:smoothness>
+          <osmand:surface>ground</osmand:surface>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+          <osmand:vehicle>permissive</osmand:vehicle>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.030205" lon="20.546419">
+        <ele>139.9</ele>
+      </trkpt>
+      <trkpt lat="52.0300972" lon="20.5457094">
+        <ele>140.8</ele>
+      </trkpt>
+      <trkpt lat="52.0299894" lon="20.5449999">
+        <ele>142.1</ele>
+      </trkpt>
+      <trkpt lat="52.0299358" lon="20.5446465">
+        <ele>143.3</ele>
+      </trkpt>
+      <trkpt lat="52.0298083" lon="20.5439456">
+        <ele>144.4</ele>
+      </trkpt>
+      <trkpt lat="52.0296809" lon="20.5432447">
+        <ele>143.7</ele>
+      </trkpt>
+      <trkpt lat="52.0295535" lon="20.5425438">
+        <ele>142.6</ele>
+      </trkpt>
+      <trkpt lat="52.0294261" lon="20.5418429">
+        <ele>142.6</ele>
+      </trkpt>
+      <trkpt lat="52.0293796" lon="20.541587">
+        <ele>143</ele>
+      </trkpt>
+      <trkpt lat="52.0289804" lon="20.5412505">
+        <ele>142.1</ele>
+      </trkpt>
+      <trkpt lat="52.0288" lon="20.541095">
+        <ele>142.8</ele>
+        <extensions>
+          <osmand:access>yes</osmand:access>
+          <osmand:smoothness>bad</osmand:smoothness>
+          <osmand:surface>ground</osmand:surface>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:vehicle>yes</osmand:vehicle>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.029081" lon="20.54081">
+        <ele>144</ele>
+        <extensions>
+          <osmand:access>yes</osmand:access>
+          <osmand:smoothness>bad</osmand:smoothness>
+          <osmand:surface>ground</osmand:surface>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:vehicle>yes</osmand:vehicle>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.029231" lon="20.540669">
+        <ele>144</ele>
+        <extensions>
+          <osmand:access>yes</osmand:access>
+          <osmand:smoothness>bad</osmand:smoothness>
+          <osmand:surface>ground</osmand:surface>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:vehicle>yes</osmand:vehicle>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.029405" lon="20.54031">
+        <ele>143.8</ele>
+        <extensions>
+          <osmand:access>yes</osmand:access>
+          <osmand:smoothness>bad</osmand:smoothness>
+          <osmand:surface>ground</osmand:surface>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:vehicle>yes</osmand:vehicle>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.029734" lon="20.539872">
+        <ele>142.8</ele>
+        <extensions>
+          <osmand:access>yes</osmand:access>
+          <osmand:smoothness>bad</osmand:smoothness>
+          <osmand:surface>ground</osmand:surface>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:vehicle>yes</osmand:vehicle>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.030667" lon="20.53978">
+        <ele>139.2</ele>
+        <extensions>
+          <osmand:access>yes</osmand:access>
+          <osmand:smoothness>bad</osmand:smoothness>
+          <osmand:surface>ground</osmand:surface>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:vehicle>yes</osmand:vehicle>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.031254" lon="20.539743">
+        <ele>138</ele>
+        <extensions>
+          <osmand:access>yes</osmand:access>
+          <osmand:smoothness>bad</osmand:smoothness>
+          <osmand:surface>ground</osmand:surface>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:vehicle>yes</osmand:vehicle>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.032078" lon="20.539721">
+        <ele>136.8</ele>
+        <extensions>
+          <osmand:access>yes</osmand:access>
+          <osmand:smoothness>very_bad</osmand:smoothness>
+          <osmand:surface>ground</osmand:surface>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:vehicle>yes</osmand:vehicle>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.032103" lon="20.539721">
+        <ele>136.5</ele>
+        <extensions>
+          <osmand:access>yes</osmand:access>
+          <osmand:smoothness>very_bad</osmand:smoothness>
+          <osmand:surface>ground</osmand:surface>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+          <osmand:vehicle>yes</osmand:vehicle>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.032078" lon="20.539721">
+        <ele>136.8</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.032488" lon="20.534929">
+        <ele>140.8</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.032889" lon="20.530139">
+        <ele>140</ele>
+        <extensions>
+          <osmand:tracktype>grade2</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.033375" lon="20.524296">
+        <ele>140</ele>
+        <extensions>
+          <osmand:tracktype>grade2</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.033647" lon="20.520907">
+        <ele>138.8</ele>
+        <extensions>
+          <osmand:tracktype>grade2</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.033742" lon="20.519977">
+        <ele>139.5</ele>
+        <extensions>
+          <osmand:surface>gravel</osmand:surface>
+          <osmand:tracktype>grade2</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.03374" lon="20.519799">
+        <ele>139.8</ele>
+        <extensions>
+          <osmand:surface>gravel</osmand:surface>
+          <osmand:tracktype>grade2</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.033713" lon="20.519594">
+        <ele>140</ele>
+        <extensions>
+          <osmand:surface>gravel</osmand:surface>
+          <osmand:tracktype>grade2</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.033524" lon="20.519232">
+        <ele>140.5</ele>
+        <extensions>
+          <osmand:surface>gravel</osmand:surface>
+          <osmand:tracktype>grade2</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.033479" lon="20.51901">
+        <ele>140.8</ele>
+        <extensions>
+          <osmand:surface>gravel</osmand:surface>
+          <osmand:tracktype>grade2</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.033471" lon="20.518758">
+        <ele>141</ele>
+        <extensions>
+          <osmand:surface>gravel</osmand:surface>
+          <osmand:tracktype>grade2</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.033529" lon="20.518456">
+        <ele>141.2</ele>
+        <extensions>
+          <osmand:surface>gravel</osmand:surface>
+          <osmand:tracktype>grade2</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.033927" lon="20.516795">
+        <ele>140.2</ele>
+        <extensions>
+          <osmand:surface>gravel</osmand:surface>
+          <osmand:tracktype>grade2</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.033965" lon="20.516557">
+        <ele>140</ele>
+        <extensions>
+          <osmand:surface>gravel</osmand:surface>
+          <osmand:tracktype>grade2</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.033984" lon="20.516338">
+        <ele>139.8</ele>
+        <extensions>
+          <osmand:surface>gravel</osmand:surface>
+          <osmand:tracktype>grade2</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.033994" lon="20.516229">
+        <ele>139.5</ele>
+        <extensions>
+          <osmand:surface>gravel</osmand:surface>
+          <osmand:tracktype>grade2</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.033979" lon="20.51592">
+        <ele>139.2</ele>
+        <extensions>
+          <osmand:surface>gravel</osmand:surface>
+          <osmand:tracktype>grade2</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.033894" lon="20.515261">
+        <ele>139</ele>
+        <extensions>
+          <osmand:surface>gravel</osmand:surface>
+          <osmand:tracktype>grade2</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.032883" lon="20.508038">
+        <ele>140</ele>
+        <extensions>
+          <osmand:surface>gravel</osmand:surface>
+          <osmand:tracktype>grade2</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.032831" lon="20.507944">
+        <ele>140</ele>
+        <extensions>
+          <osmand:surface>ground</osmand:surface>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.032998" lon="20.50788">
+        <ele>139.5</ele>
+        <extensions>
+          <osmand:surface>ground</osmand:surface>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.032831" lon="20.507944">
+        <ele>140</ele>
+        <extensions>
+          <osmand:surface>gravel</osmand:surface>
+          <osmand:tracktype>grade2</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.03275" lon="20.507935">
+        <ele>140</ele>
+        <extensions>
+          <osmand:surface>gravel</osmand:surface>
+          <osmand:tracktype>grade2</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.032223" lon="20.508139">
+        <ele>141</ele>
+        <extensions>
+          <osmand:surface>gravel</osmand:surface>
+          <osmand:tracktype>grade2</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.031378" lon="20.50844">
+        <ele>142.2</ele>
+        <extensions>
+          <osmand:surface>gravel</osmand:surface>
+          <osmand:tracktype>grade2</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.0305" lon="20.508783">
+        <ele>143.5</ele>
+        <extensions>
+          <osmand:surface>gravel</osmand:surface>
+          <osmand:tracktype>grade2</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.029638" lon="20.509104">
+        <ele>145.2</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.029242" lon="20.509245">
+        <ele>146</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.029219" lon="20.509525">
+        <ele>145.8</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.029242" lon="20.509245">
+        <ele>146</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.02941" lon="20.507102">
+        <ele>145</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.029826" lon="20.501718">
+        <ele>143</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.03003" lon="20.499081">
+        <ele>134.8</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.029971" lon="20.4991">
+        <ele>134.8</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.03003" lon="20.499081">
+        <ele>134.8</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.030075" lon="20.499067">
+        <ele>134.5</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.03039" lon="20.49904">
+        <ele>134.5</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.030552" lon="20.499049">
+        <ele>134.5</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.032007" lon="20.499527">
+        <ele>132.8</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.03267" lon="20.499783">
+        <ele>130.5</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.03304" lon="20.500026">
+        <ele>130.2</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.033274" lon="20.500265">
+        <ele>129.8</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.033662" lon="20.500708">
+        <ele>129</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.03384" lon="20.500869">
+        <ele>128.8</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.034053" lon="20.501025">
+        <ele>128.8</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.034288" lon="20.501138">
+        <ele>128.5</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.03448" lon="20.501159">
+        <ele>128.2</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>unclassified</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.034475" lon="20.501325">
+        <ele>128</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>unclassified</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.03448" lon="20.501159">
+        <ele>128.2</ele>
+        <extensions>
+          <osmand:smoothness>bad</osmand:smoothness>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>unclassified</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.034564" lon="20.500338">
+        <ele>129.5</ele>
+        <extensions>
+          <osmand:smoothness>bad</osmand:smoothness>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>unclassified</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.03458" lon="20.500211">
+        <ele>129.5</ele>
+        <extensions>
+          <osmand:smoothness>bad</osmand:smoothness>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>unclassified</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.034658" lon="20.499603">
+        <ele>129</ele>
+        <extensions>
+          <osmand:smoothness>bad</osmand:smoothness>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>unclassified</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.03469" lon="20.499363">
+        <ele>129</ele>
+        <extensions>
+          <osmand:smoothness>bad</osmand:smoothness>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>unclassified</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.034705" lon="20.499008">
+        <ele>128.8</ele>
+        <extensions>
+          <osmand:smoothness>bad</osmand:smoothness>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>unclassified</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.034686" lon="20.498614">
+        <ele>128.2</ele>
+        <extensions>
+          <osmand:smoothness>bad</osmand:smoothness>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>unclassified</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.03463" lon="20.498172">
+        <ele>127.8</ele>
+        <extensions>
+          <osmand:smoothness>bad</osmand:smoothness>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>unclassified</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.03456" lon="20.497824">
+        <ele>127.2</ele>
+        <extensions>
+          <osmand:smoothness>bad</osmand:smoothness>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>unclassified</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.034491" lon="20.49752">
+        <ele>127</ele>
+        <extensions>
+          <osmand:smoothness>bad</osmand:smoothness>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>unclassified</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.03442" lon="20.497275">
+        <ele>127</ele>
+        <extensions>
+          <osmand:smoothness>bad</osmand:smoothness>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>unclassified</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.034337" lon="20.497039">
+        <ele>127</ele>
+        <extensions>
+          <osmand:smoothness>bad</osmand:smoothness>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>unclassified</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.034226" lon="20.496782">
+        <ele>127</ele>
+        <extensions>
+          <osmand:smoothness>bad</osmand:smoothness>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>unclassified</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.034075" lon="20.496495">
+        <ele>127</ele>
+        <extensions>
+          <osmand:smoothness>bad</osmand:smoothness>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>unclassified</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.033844" lon="20.496143">
+        <ele>127.5</ele>
+        <extensions>
+          <osmand:smoothness>bad</osmand:smoothness>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>unclassified</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.033657" lon="20.495915">
+        <ele>127.8</ele>
+        <extensions>
+          <osmand:smoothness>bad</osmand:smoothness>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>unclassified</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.033415" lon="20.49569">
+        <ele>128</ele>
+        <extensions>
+          <osmand:smoothness>bad</osmand:smoothness>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>unclassified</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.033065" lon="20.495482">
+        <ele>128</ele>
+        <extensions>
+          <osmand:smoothness>bad</osmand:smoothness>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>unclassified</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.032675" lon="20.49533">
+        <ele>128</ele>
+        <extensions>
+          <osmand:smoothness>bad</osmand:smoothness>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>unclassified</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.032326" lon="20.495227">
+        <ele>128</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>unclassified</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.032264" lon="20.495389">
+        <ele>128</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>unclassified</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.031965" lon="20.495928">
+        <ele>128</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>unclassified</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.031573" lon="20.496579">
+        <ele>128.2</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>unclassified</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.031455" lon="20.49677">
+        <ele>129</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>unclassified</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.031239" lon="20.497083">
+        <ele>130.2</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>unclassified</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.031086" lon="20.497246">
+        <ele>130.8</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>unclassified</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.030882" lon="20.4974">
+        <ele>131.8</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>unclassified</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.030583" lon="20.497553">
+        <ele>132</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>unclassified</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.030226" lon="20.497623">
+        <ele>132</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>unclassified</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.029884" lon="20.497573">
+        <ele>132</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>unclassified</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.029375" lon="20.497411">
+        <ele>131.8</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>unclassified</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.028877" lon="20.497254">
+        <ele>131.8</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>unclassified</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.028165" lon="20.497011">
+        <ele>132</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>unclassified</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.027828" lon="20.496838">
+        <ele>132</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>unclassified</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.02772" lon="20.49674">
+        <ele>131.8</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>unclassified</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.027353" lon="20.496405">
+        <ele>131.5</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>unclassified</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.026784" lon="20.495842">
+        <ele>130</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>unclassified</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.026476" lon="20.495619">
+        <ele>130.2</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>unclassified</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.026228" lon="20.495482">
+        <ele>130.8</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>unclassified</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.025464" lon="20.495223">
+        <ele>132</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>unclassified</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.020335" lon="20.493532">
+        <ele>138.5</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>unclassified</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.020031" lon="20.493341">
+        <ele>139.8</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>unclassified</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.019814" lon="20.493147">
+        <ele>140.2</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>unclassified</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.019767" lon="20.493089">
+        <ele>140.2</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>unclassified</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.019744" lon="20.493059">
+        <ele>140.5</ele>
+        <extensions>
+          <osmand:highway>path</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.019712" lon="20.493123">
+        <ele>140.8</ele>
+        <extensions>
+          <osmand:highway>path</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.019679" lon="20.493166">
+        <ele>141</ele>
+        <extensions>
+          <osmand:highway>path</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.019508" lon="20.493267">
+        <ele>141.5</ele>
+        <extensions>
+          <osmand:highway>path</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.019284" lon="20.493551">
+        <ele>141.8</ele>
+        <extensions>
+          <osmand:highway>path</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.019139" lon="20.49363">
+        <ele>142</ele>
+        <extensions>
+          <osmand:highway>path</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.019051" lon="20.493659">
+        <ele>142.2</ele>
+        <extensions>
+          <osmand:highway>path</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.018974" lon="20.493654">
+        <ele>142.5</ele>
+        <extensions>
+          <osmand:highway>path</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.018295" lon="20.493526">
+        <ele>145</ele>
+        <extensions>
+          <osmand:highway>path</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.017886" lon="20.493415">
+        <ele>145.5</ele>
+        <extensions>
+          <osmand:highway>path</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.017647" lon="20.493371">
+        <ele>145.8</ele>
+        <extensions>
+          <osmand:highway>path</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.017493" lon="20.493358">
+        <ele>146</ele>
+        <extensions>
+          <osmand:highway>path</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.016984" lon="20.493426">
+        <ele>148</ele>
+        <extensions>
+          <osmand:highway>path</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.016921" lon="20.493424">
+        <ele>148.2</ele>
+        <extensions>
+          <osmand:highway>path</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.016872" lon="20.493413">
+        <ele>148.5</ele>
+        <extensions>
+          <osmand:highway>path</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.016514" lon="20.493256">
+        <ele>149.2</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:route_bicycle_lcn>yes</osmand:route_bicycle_lcn>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>1</osmand:estimated_traffic_class>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.016508" lon="20.493287">
+        <ele>149.2</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:route_bicycle_lcn>yes</osmand:route_bicycle_lcn>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>1</osmand:estimated_traffic_class>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.016514" lon="20.493256">
+        <ele>149.2</ele>
+        <extensions>
+          <osmand:tracktype>grade1</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.015917" lon="20.493079">
+        <ele>150</ele>
+        <extensions>
+          <osmand:tracktype>grade1</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.015257" lon="20.492868">
+        <ele>152</ele>
+        <extensions>
+          <osmand:tracktype>grade1</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.014822" lon="20.492771">
+        <ele>152.2</ele>
+        <extensions>
+          <osmand:tracktype>grade1</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.014275" lon="20.492641">
+        <ele>151</ele>
+        <extensions>
+          <osmand:tracktype>grade1</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.013701" lon="20.492468">
+        <ele>148.8</ele>
+        <extensions>
+          <osmand:tracktype>grade1</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.013668" lon="20.492457">
+        <ele>148.5</ele>
+        <extensions>
+          <osmand:tracktype>grade1</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.013062" lon="20.492268">
+        <ele>145.5</ele>
+        <extensions>
+          <osmand:tracktype>grade1</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.011578" lon="20.491763">
+        <ele>138</ele>
+        <extensions>
+          <osmand:tracktype>grade1</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.011503" lon="20.491752">
+        <ele>138</ele>
+        <extensions>
+          <osmand:tracktype>grade1</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.011461" lon="20.491775">
+        <ele>138</ele>
+        <extensions>
+          <osmand:tracktype>grade1</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.011424" lon="20.491815">
+        <ele>138.2</ele>
+        <extensions>
+          <osmand:tracktype>grade1</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.011394" lon="20.491873">
+        <ele>138.2</ele>
+        <extensions>
+          <osmand:tracktype>grade1</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.011383" lon="20.491921">
+        <ele>138.2</ele>
+      </trkpt>
+      <trkpt lat="52.0112028" lon="20.4918648">
+        <ele>138.2</ele>
+      </trkpt>
+      <trkpt lat="52.010911" lon="20.4915509">
+        <ele>137.6</ele>
+      </trkpt>
+      <trkpt lat="52.010908" lon="20.491569">
+        <ele>137.5</ele>
+        <extensions>
+          <osmand:tracktype>grade1</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.010234" lon="20.491377">
+        <ele>137.5</ele>
+        <extensions>
+          <osmand:tracktype>grade1</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.008534" lon="20.490887">
+        <ele>144.5</ele>
+        <extensions>
+          <osmand:tracktype>grade1</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.006554" lon="20.490221">
+        <ele>145.2</ele>
+        <extensions>
+          <osmand:tracktype>grade1</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.006471" lon="20.490165">
+        <ele>145.2</ele>
+        <extensions>
+          <osmand:tracktype>grade1</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.006442" lon="20.490121">
+        <ele>145.2</ele>
+        <extensions>
+          <osmand:tracktype>grade1</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.006426" lon="20.490068">
+        <ele>145.2</ele>
+        <extensions>
+          <osmand:tracktype>grade1</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.006422" lon="20.489991">
+        <ele>145.2</ele>
+        <extensions>
+          <osmand:tracktype>grade1</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.006426" lon="20.48992">
+        <ele>145.5</ele>
+        <extensions>
+          <osmand:tracktype>grade1</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.006632" lon="20.488413">
+        <ele>148.8</ele>
+        <extensions>
+          <osmand:tracktype>grade1</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.006729" lon="20.48801">
+        <ele>148</ele>
+        <extensions>
+          <osmand:tracktype>grade1</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.006844" lon="20.487618">
+        <ele>147</ele>
+        <extensions>
+          <osmand:tracktype>grade1</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.006966" lon="20.487237">
+        <ele>146.2</ele>
+        <extensions>
+          <osmand:highway>unclassified</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.005401" lon="20.48902">
+        <ele>147.2</ele>
+        <extensions>
+          <osmand:highway>unclassified</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.005215" lon="20.489225">
+        <ele>147.2</ele>
+        <extensions>
+          <osmand:highway>unclassified</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.005129" lon="20.489294">
+        <ele>147.2</ele>
+        <extensions>
+          <osmand:highway>unclassified</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.005085" lon="20.48933">
+        <ele>147.2</ele>
+        <extensions>
+          <osmand:highway>unclassified</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.005086" lon="20.489642">
+        <ele>146.5</ele>
+        <extensions>
+          <osmand:highway>unclassified</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.005088" lon="20.490298">
+        <ele>145.8</ele>
+        <extensions>
+          <osmand:highway>unclassified</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.005084" lon="20.492132">
+        <ele>146.8</ele>
+        <extensions>
+          <osmand:tracktype>grade1</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.0051" lon="20.492122">
+        <ele>146.5</ele>
+        <extensions>
+          <osmand:tracktype>grade1</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.00545" lon="20.49192">
+        <ele>145.5</ele>
+        <extensions>
+          <osmand:tracktype>grade1</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.005715" lon="20.491696">
+        <ele>144.2</ele>
+        <extensions>
+          <osmand:tracktype>grade1</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.005866" lon="20.491503">
+        <ele>143.8</ele>
+        <extensions>
+          <osmand:tracktype>grade1</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.005924" lon="20.491418">
+        <ele>143.8</ele>
+        <extensions>
+          <osmand:tracktype>grade1</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.006072" lon="20.49115">
+        <ele>144</ele>
+        <extensions>
+          <osmand:tracktype>grade1</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.006158" lon="20.490962">
+        <ele>144.2</ele>
+        <extensions>
+          <osmand:tracktype>grade1</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.006334" lon="20.490848">
+        <ele>144.5</ele>
+        <extensions>
+          <osmand:tracktype>grade1</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.006393" lon="20.49082">
+        <ele>144.5</ele>
+        <extensions>
+          <osmand:tracktype>grade1</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.006502" lon="20.490796">
+        <ele>144.8</ele>
+        <extensions>
+          <osmand:tracktype>grade1</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.006618" lon="20.490815">
+        <ele>144.8</ele>
+        <extensions>
+          <osmand:tracktype>grade1</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.006651" lon="20.490824">
+        <ele>144.8</ele>
+        <extensions>
+          <osmand:tracktype>grade1</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.006771" lon="20.490861">
+        <ele>144.8</ele>
+        <extensions>
+          <osmand:tracktype>grade1</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.007081" lon="20.490864">
+        <ele>144.2</ele>
+        <extensions>
+          <osmand:tracktype>grade1</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.007329" lon="20.490929">
+        <ele>143.8</ele>
+        <extensions>
+          <osmand:tracktype>grade1</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.008005" lon="20.49115">
+        <ele>144.2</ele>
+        <extensions>
+          <osmand:tracktype>grade1</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.008782" lon="20.491436">
+        <ele>143.5</ele>
+        <extensions>
+          <osmand:tracktype>grade1</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.009601" lon="20.491714">
+        <ele>139.8</ele>
+        <extensions>
+          <osmand:tracktype>grade1</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.009607" lon="20.491717">
+        <ele>139.8</ele>
+        <extensions>
+          <osmand:tracktype>grade1</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.010625" lon="20.492105">
+        <ele>138</ele>
+        <extensions>
+          <osmand:tracktype>grade1</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.010682" lon="20.49212">
+        <ele>138</ele>
+        <extensions>
+          <osmand:tracktype>grade1</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.010731" lon="20.492123">
+        <ele>138</ele>
+        <extensions>
+          <osmand:tracktype>grade1</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.010798" lon="20.492113">
+        <ele>138</ele>
+        <extensions>
+          <osmand:tracktype>grade1</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.01086" lon="20.492121">
+        <ele>138</ele>
+        <extensions>
+          <osmand:tracktype>grade1</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.010963" lon="20.49218">
+        <ele>138</ele>
+        <extensions>
+          <osmand:tracktype>grade1</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.011009" lon="20.49222">
+        <ele>138.2</ele>
+        <extensions>
+          <osmand:tracktype>grade1</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.011038" lon="20.492226">
+        <ele>138.2</ele>
+        <extensions>
+          <osmand:tracktype>grade1</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.01107" lon="20.492218">
+        <ele>138.2</ele>
+        <extensions>
+          <osmand:tracktype>grade1</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.011104" lon="20.492184">
+        <ele>138.2</ele>
+        <extensions>
+          <osmand:tracktype>grade1</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.011129" lon="20.492144">
+        <ele>138.7</ele>
+      </trkpt>
+      <trkpt lat="52.0113238" lon="20.4922775">
+        <ele>139.2</ele>
+      </trkpt>
+      <trkpt lat="52.0117634" lon="20.4924315">
+        <ele>139</ele>
+      </trkpt>
+      <trkpt lat="52.012203" lon="20.4925854">
+        <ele>141.1</ele>
+      </trkpt>
+      <trkpt lat="52.0126425" lon="20.4927393">
+        <ele>144.1</ele>
+      </trkpt>
+      <trkpt lat="52.0130821" lon="20.4928933">
+        <ele>145.5</ele>
+      </trkpt>
+      <trkpt lat="52.0135031" lon="20.4930407">
+        <ele>145.3</ele>
+      </trkpt>
+      <trkpt lat="52.013485" lon="20.493034">
+        <ele>147.2</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.013452" lon="20.493252">
+        <ele>147.2</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.012878" lon="20.495033">
+        <ele>153.8</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.012348" lon="20.496733">
+        <ele>149.8</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.012219" lon="20.497146">
+        <ele>148.5</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.012181" lon="20.497396">
+        <ele>148</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.012166" lon="20.497809">
+        <ele>147.2</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.012165" lon="20.498103">
+        <ele>146.8</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.012217" lon="20.499984">
+        <ele>146.2</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.012212" lon="20.500529">
+        <ele>146.5</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.012196" lon="20.501103">
+        <ele>147</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.012156" lon="20.501575">
+        <ele>147.8</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.012144" lon="20.502061">
+        <ele>147.8</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.012131" lon="20.502516">
+        <ele>147.8</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.012111" lon="20.502856">
+        <ele>147.8</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.012103" lon="20.503007">
+        <ele>147.8</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.012093" lon="20.503415">
+        <ele>148</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.012105" lon="20.503764">
+        <ele>147.8</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.012133" lon="20.504029">
+        <ele>147.8</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.012247" lon="20.504642">
+        <ele>148</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.012429" lon="20.505536">
+        <ele>149.8</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.012458" lon="20.505805">
+        <ele>150.5</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.012468" lon="20.506271">
+        <ele>151</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.012491" lon="20.506531">
+        <ele>151.8</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.012485" lon="20.506757">
+        <ele>151.8</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.012457" lon="20.507124">
+        <ele>151.5</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.012414" lon="20.508449">
+        <ele>151.2</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.012418" lon="20.508839">
+        <ele>151.2</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.012571" lon="20.510187">
+        <ele>152.5</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.012732" lon="20.511223">
+        <ele>151</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.012746" lon="20.511485">
+        <ele>150.5</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.012765" lon="20.512124">
+        <ele>149.8</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.012805" lon="20.512456">
+        <ele>149.8</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.012856" lon="20.513162">
+        <ele>148.8</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.012854" lon="20.5134">
+        <ele>148.2</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.012838" lon="20.513645">
+        <ele>148</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.012817" lon="20.513827">
+        <ele>147.8</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.012779" lon="20.514015">
+        <ele>147.2</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.01276" lon="20.514216">
+        <ele>147</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.012786" lon="20.514355">
+        <ele>147</ele>
+        <extensions>
+          <osmand:tracktype>grade3</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.012896" lon="20.514637">
+        <ele>147.5</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:route_bicycle_lcn>yes</osmand:route_bicycle_lcn>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>1</osmand:estimated_traffic_class>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.012872" lon="20.514764">
+        <ele>147</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:route_bicycle_lcn>yes</osmand:route_bicycle_lcn>
+          <osmand:highway>tertiary</osmand:highway>
+          <osmand:estimated_traffic_class>1</osmand:estimated_traffic_class>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.012843" lon="20.514928">
+        <ele>146.8</ele>
+        <extensions>
+          <osmand:tracktype>grade2</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.012977" lon="20.51501">
+        <ele>148</ele>
+        <extensions>
+          <osmand:tracktype>grade2</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.013103" lon="20.515039">
+        <ele>149.5</ele>
+        <extensions>
+          <osmand:tracktype>grade2</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.013189" lon="20.515019">
+        <ele>150.2</ele>
+        <extensions>
+          <osmand:tracktype>grade2</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.016166" lon="20.513944">
+        <ele>158.2</ele>
+        <extensions>
+          <osmand:tracktype>grade2</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.018315" lon="20.513177">
+        <ele>153.8</ele>
+        <extensions>
+          <osmand:tracktype>grade2</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.019454" lon="20.512763">
+        <ele>153.2</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.024383" lon="20.510987">
+        <ele>146</ele>
+        <extensions>
+          <osmand:surface>compacted</osmand:surface>
+          <osmand:tracktype>grade2</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.024696" lon="20.510837">
+        <ele>146</ele>
+        <extensions>
+          <osmand:surface>compacted</osmand:surface>
+          <osmand:tracktype>grade2</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.025005" lon="20.510728">
+        <ele>146</ele>
+        <extensions>
+          <osmand:tracktype>grade2</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.02886" lon="20.509378">
+        <ele>146</ele>
+        <extensions>
+          <osmand:tracktype>grade2</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.029242" lon="20.509245">
+        <ele>146</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.0284" lon="20.519947">
+        <ele>144.8</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.028255" lon="20.521896">
+        <ele>146</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.027945" lon="20.525774">
+        <ele>153.8</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.027569" lon="20.530588">
+        <ele>149.5</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.027558" lon="20.530733">
+        <ele>149.5</ele>
+        <extensions>
+          <osmand:surface>ground</osmand:surface>
+          <osmand:highway>path</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.027324" lon="20.533915">
+        <ele>150.2</ele>
+        <extensions>
+          <osmand:surface>ground</osmand:surface>
+          <osmand:highway>path</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.027269" lon="20.53445">
+        <ele>149</ele>
+        <extensions>
+          <osmand:surface>ground</osmand:surface>
+          <osmand:highway>path</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.026998" lon="20.53461">
+        <ele>148.2</ele>
+        <extensions>
+          <osmand:surface>ground</osmand:surface>
+          <osmand:highway>path</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.026836" lon="20.534652">
+        <ele>147.8</ele>
+        <extensions>
+          <osmand:surface>ground</osmand:surface>
+          <osmand:highway>path</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.026635" lon="20.534495">
+        <ele>148.5</ele>
+        <extensions>
+          <osmand:surface>ground</osmand:surface>
+          <osmand:highway>path</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.02651" lon="20.534469">
+        <ele>149.5</ele>
+        <extensions>
+          <osmand:surface>ground</osmand:surface>
+          <osmand:highway>path</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.026283" lon="20.534672">
+        <ele>150</ele>
+        <extensions>
+          <osmand:surface>ground</osmand:surface>
+          <osmand:highway>path</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.026123" lon="20.534866">
+        <ele>150.2</ele>
+        <extensions>
+          <osmand:surface>ground</osmand:surface>
+          <osmand:highway>path</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.026028" lon="20.535372">
+        <ele>149.5</ele>
+        <extensions>
+          <osmand:surface>ground</osmand:surface>
+          <osmand:highway>path</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.025608" lon="20.535752">
+        <ele>150.5</ele>
+        <extensions>
+          <osmand:surface>ground</osmand:surface>
+          <osmand:highway>path</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.025348" lon="20.536036">
+        <ele>150.8</ele>
+        <extensions>
+          <osmand:surface>ground</osmand:surface>
+          <osmand:highway>path</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.025258" lon="20.536233">
+        <ele>150.5</ele>
+        <extensions>
+          <osmand:surface>ground</osmand:surface>
+          <osmand:highway>path</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.024995" lon="20.536401">
+        <ele>151.2</ele>
+        <extensions>
+          <osmand:surface>ground</osmand:surface>
+          <osmand:highway>path</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.024884" lon="20.536577">
+        <ele>151.5</ele>
+        <extensions>
+          <osmand:surface>ground</osmand:surface>
+          <osmand:highway>path</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.024806" lon="20.536845">
+        <ele>151.5</ele>
+        <extensions>
+          <osmand:surface>ground</osmand:surface>
+          <osmand:highway>path</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.02474" lon="20.537217">
+        <ele>151.8</ele>
+        <extensions>
+          <osmand:surface>ground</osmand:surface>
+          <osmand:highway>path</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.0245" lon="20.538153">
+        <ele>153</ele>
+        <extensions>
+          <osmand:surface>ground</osmand:surface>
+          <osmand:highway>path</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.024378" lon="20.53879">
+        <ele>154.2</ele>
+        <extensions>
+          <osmand:surface>ground</osmand:surface>
+          <osmand:highway>path</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.024286" lon="20.539333">
+        <ele>155.2</ele>
+        <extensions>
+          <osmand:surface>ground</osmand:surface>
+          <osmand:highway>path</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.024424" lon="20.539478">
+        <ele>154.5</ele>
+        <extensions>
+          <osmand:surface>ground</osmand:surface>
+          <osmand:highway>path</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.024609" lon="20.539625">
+        <ele>153.5</ele>
+        <extensions>
+          <osmand:surface>ground</osmand:surface>
+          <osmand:highway>path</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.024834" lon="20.539798">
+        <ele>152.5</ele>
+        <extensions>
+          <osmand:surface>ground</osmand:surface>
+          <osmand:highway>path</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.025114" lon="20.539922">
+        <ele>151.2</ele>
+        <extensions>
+          <osmand:surface>ground</osmand:surface>
+          <osmand:highway>path</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.025328" lon="20.54006">
+        <ele>150.2</ele>
+        <extensions>
+          <osmand:surface>ground</osmand:surface>
+          <osmand:highway>path</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.025645" lon="20.540187">
+        <ele>149</ele>
+        <extensions>
+          <osmand:surface>ground</osmand:surface>
+          <osmand:highway>path</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.025924" lon="20.539654">
+        <ele>147.8</ele>
+        <extensions>
+          <osmand:surface>ground</osmand:surface>
+          <osmand:highway>path</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.026066" lon="20.539472">
+        <ele>147.5</ele>
+        <extensions>
+          <osmand:surface>ground</osmand:surface>
+          <osmand:highway>path</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.026182" lon="20.539404">
+        <ele>147.8</ele>
+        <extensions>
+          <osmand:surface>ground</osmand:surface>
+          <osmand:highway>path</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.026297" lon="20.539388">
+        <ele>147.8</ele>
+        <extensions>
+          <osmand:surface>ground</osmand:surface>
+          <osmand:highway>path</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.026398" lon="20.539503">
+        <ele>148.2</ele>
+        <extensions>
+          <osmand:surface>ground</osmand:surface>
+          <osmand:highway>path</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.026495" lon="20.539663">
+        <ele>148.8</ele>
+        <extensions>
+          <osmand:surface>ground</osmand:surface>
+          <osmand:highway>path</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.026637" lon="20.53981">
+        <ele>149.2</ele>
+        <extensions>
+          <osmand:surface>ground</osmand:surface>
+          <osmand:highway>path</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.026767" lon="20.539895">
+        <ele>149.5</ele>
+        <extensions>
+          <osmand:surface>ground</osmand:surface>
+          <osmand:highway>path</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.026848" lon="20.540019">
+        <ele>149.5</ele>
+        <extensions>
+          <osmand:surface>ground</osmand:surface>
+          <osmand:highway>path</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.026903" lon="20.540276">
+        <ele>148.8</ele>
+        <extensions>
+          <osmand:surface>ground</osmand:surface>
+          <osmand:highway>path</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.027005" lon="20.5404">
+        <ele>148</ele>
+        <extensions>
+          <osmand:surface>ground</osmand:surface>
+          <osmand:highway>path</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.027119" lon="20.540408">
+        <ele>147.8</ele>
+        <extensions>
+          <osmand:surface>ground</osmand:surface>
+          <osmand:highway>path</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.027261" lon="20.540346">
+        <ele>147.5</ele>
+        <extensions>
+          <osmand:surface>ground</osmand:surface>
+          <osmand:highway>path</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.027349" lon="20.540473">
+        <ele>147</ele>
+        <extensions>
+          <osmand:surface>ground</osmand:surface>
+          <osmand:highway>path</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.027431" lon="20.540676">
+        <ele>146.5</ele>
+        <extensions>
+          <osmand:surface>ground</osmand:surface>
+          <osmand:highway>path</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.027648" lon="20.541112">
+        <ele>144.8</ele>
+        <extensions>
+          <osmand:surface>ground</osmand:surface>
+          <osmand:highway>path</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.027913" lon="20.541561">
+        <ele>142.8</ele>
+        <extensions>
+          <osmand:surface>ground</osmand:surface>
+          <osmand:highway>path</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.028013" lon="20.541762">
+        <ele>142</ele>
+        <extensions>
+          <osmand:surface>ground</osmand:surface>
+          <osmand:highway>path</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.02803" lon="20.541872">
+        <ele>142</ele>
+        <extensions>
+          <osmand:surface>ground</osmand:surface>
+          <osmand:highway>path</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.027997" lon="20.542041">
+        <ele>142</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.027996" lon="20.542042">
+        <ele>142</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.027841" lon="20.542256">
+        <ele>142.8</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.02739" lon="20.542851">
+        <ele>143.5</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.027025" lon="20.543283">
+        <ele>143.5</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.026882" lon="20.543481">
+        <ele>143.8</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.026665" lon="20.543836">
+        <ele>144.5</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.026468" lon="20.544187">
+        <ele>145.5</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.025726" lon="20.545174">
+        <ele>148</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.024241" lon="20.547067">
+        <ele>147</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.022786" lon="20.548966">
+        <ele>151</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.022524" lon="20.549309">
+        <ele>152</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.022499" lon="20.549689">
+        <ele>152.5</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.023045" lon="20.554363">
+        <ele>146</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.022977" lon="20.554474">
+        <ele>146</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.022145" lon="20.55464">
+        <ele>149</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.021701" lon="20.556262">
+        <ele>150</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.021668" lon="20.556386">
+        <ele>150.2</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>unclassified</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.020448" lon="20.555745">
+        <ele>154.5</ele>
+        <extensions>
+          <osmand:surface>asphalt</osmand:surface>
+          <osmand:highway>unclassified</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.019974" lon="20.5555">
+        <ele>153.8</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.019847" lon="20.555736">
+        <ele>153.8</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.019754" lon="20.556002">
+        <ele>153.2</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.019686" lon="20.556362">
+        <ele>152.5</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.019677" lon="20.556698">
+        <ele>152</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.019716" lon="20.557117">
+        <ele>152.5</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.019776" lon="20.557462">
+        <ele>152.5</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.020005" lon="20.558152">
+        <ele>152</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.0202" lon="20.558386">
+        <ele>151.8</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.020399" lon="20.558802">
+        <ele>153.2</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.020536" lon="20.559024">
+        <ele>154</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.02079" lon="20.55932">
+        <ele>154.8</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.020942" lon="20.559614">
+        <ele>155.2</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.021028" lon="20.559758">
+        <ele>155</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.021217" lon="20.560008">
+        <ele>154.2</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.021379" lon="20.560291">
+        <ele>153.8</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.021621" lon="20.560748">
+        <ele>153.8</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.021713" lon="20.560843">
+        <ele>153.8</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.021841" lon="20.56093">
+        <ele>153.8</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.021896" lon="20.560967">
+        <ele>154</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.022171" lon="20.56113">
+        <ele>154</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.02235" lon="20.561295">
+        <ele>154</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.022492" lon="20.561523">
+        <ele>154.5</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.022584" lon="20.561884">
+        <ele>154.8</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.02263" lon="20.562292">
+        <ele>155.5</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.022633" lon="20.562651">
+        <ele>156.5</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.022653" lon="20.562877">
+        <ele>157</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.022722" lon="20.563193">
+        <ele>157.5</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.022778" lon="20.563488">
+        <ele>157.8</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.022867" lon="20.56374">
+        <ele>157.5</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.02293" lon="20.564336">
+        <ele>158</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.022924" lon="20.564851">
+        <ele>159</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.022906" lon="20.565125">
+        <ele>159.5</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.02291" lon="20.565344">
+        <ele>159.5</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.022955" lon="20.565538">
+        <ele>159.5</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.023081" lon="20.565808">
+        <ele>159</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.023211" lon="20.565951">
+        <ele>158.8</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.023362" lon="20.566063">
+        <ele>158.5</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.023521" lon="20.566277">
+        <ele>158.8</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.023749" lon="20.566778">
+        <ele>160</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.023797" lon="20.566841">
+        <ele>160</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.02382" lon="20.566871">
+        <ele>160</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.026344" lon="20.568552">
+        <ele>153.2</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.026411" lon="20.568537">
+        <ele>152.5</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.026446" lon="20.56853">
+        <ele>152.2</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.026589" lon="20.568641">
+        <ele>151.2</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.02666" lon="20.568648">
+        <ele>150.8</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.026802" lon="20.568615">
+        <ele>150.5</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.028122" lon="20.568041">
+        <ele>146.8</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.028954" lon="20.56766">
+        <ele>142.5</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.029428" lon="20.567575">
+        <ele>141.8</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.029806" lon="20.567393">
+        <ele>142</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.030047" lon="20.567189">
+        <ele>142.5</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.030489" lon="20.56697">
+        <ele>141.2</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.030977" lon="20.566798">
+        <ele>139.5</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.031079" lon="20.566742">
+        <ele>139.2</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.03122" lon="20.56671">
+        <ele>139</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.03145" lon="20.566572">
+        <ele>138.5</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.031631" lon="20.566512">
+        <ele>138.2</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.031747" lon="20.566406">
+        <ele>138.2</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.032395" lon="20.566311">
+        <ele>138.8</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.032535" lon="20.566222">
+        <ele>138.8</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.032636" lon="20.56601">
+        <ele>138.8</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.032875" lon="20.565918">
+        <ele>138.5</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.033018" lon="20.565804">
+        <ele>138.2</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.033289" lon="20.565713">
+        <ele>138</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.033607" lon="20.565533">
+        <ele>137.2</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.033896" lon="20.565525">
+        <ele>136.5</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.034329" lon="20.565344">
+        <ele>135.5</ele>
+        <extensions>
+          <osmand:tracktype>grade5</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.034894" lon="20.565132">
+        <ele>134.2</ele>
+        <extensions>
+          <osmand:tracktype>grade4</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.034898" lon="20.565239">
+        <ele>134</ele>
+        <extensions>
+          <osmand:tracktype>grade4</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.034921" lon="20.565744">
+        <ele>134</ele>
+        <extensions>
+          <osmand:tracktype>grade4</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.034908" lon="20.565986">
+        <ele>134</ele>
+        <extensions>
+          <osmand:tracktype>grade4</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.03478" lon="20.566407">
+        <ele>134.5</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.034828" lon="20.566513">
+        <ele>134.2</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.035145" lon="20.566528">
+        <ele>134.2</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.035282" lon="20.566595">
+        <ele>134.5</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.03556" lon="20.566654">
+        <ele>135.2</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.035777" lon="20.566498">
+        <ele>135.2</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.035889" lon="20.566262">
+        <ele>135</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.035946" lon="20.566102">
+        <ele>134.5</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.036137" lon="20.565985">
+        <ele>134.5</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.036375" lon="20.565871">
+        <ele>134.5</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.036691" lon="20.565757">
+        <ele>134.8</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.037544" lon="20.565332">
+        <ele>133.8</ele>
+        <extensions>
+          <osmand:highway>track</osmand:highway>
+          <osmand:reversedirection>yes</osmand:reversedirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.037805" lon="20.565254">
+        <ele>133</ele>
+        <extensions>
+          <osmand:tracktype>grade4</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.03762" lon="20.564718">
+        <ele>133.2</ele>
+        <extensions>
+          <osmand:tracktype>grade4</osmand:tracktype>
+          <osmand:highway>track</osmand:highway>
+        </extensions>
+      </trkpt>
+      <trkpt lat="52.037568" lon="20.564613">
+        <ele>133.2</ele>
+      </trkpt>
+    </trkseg>
+  </trk>
+  <extensions>
+    <osmand:show_arrows>false</osmand:show_arrows>
+    <osmand:show_start_finish>true</osmand:show_start_finish>
+    <osmand:split_interval>0.0</osmand:split_interval>
+    <osmand:split_type>no_split</osmand:split_type>
+    <osmand:line_3d_visualization_by_type>none</osmand:line_3d_visualization_by_type>
+    <osmand:line_3d_visualization_wall_color_type>none</osmand:line_3d_visualization_wall_color_type>
+    <osmand:line_3d_visualization_position_type>top</osmand:line_3d_visualization_position_type>
+    <osmand:vertical_exaggeration_scale>1.0</osmand:vertical_exaggeration_scale>
+    <osmand:elevation_meters>1000.0</osmand:elevation_meters>
+    <osmand:color_palette>default</osmand:color_palette>
+    <osmand:color>#EEEE10</osmand:color>
+    <osmand:width>bold</osmand:width>
+    <osmand:coloring_type>solid</osmand:coloring_type>
+  </extensions>
+</gpx>
